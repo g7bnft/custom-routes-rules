@@ -120,6 +120,7 @@ ksyuncdn.com
 cdn-apple.com
 windowsupdate.com
 bing.com
+www.bing.com
 icloud.com
 microsoft.com
 gfx.ms

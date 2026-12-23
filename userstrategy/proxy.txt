@@ -54,3 +54,5 @@ qichiyu.com
 nvcr.io
 nvidia.com
 jfrog.io
+kickasstorrents.to
+kickasstorrents.cr

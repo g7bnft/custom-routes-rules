@@ -60,3 +60,4 @@ oraclecloud.com
 oracle.com
 oraclevcn.com
 oracleimg.com
+truste.com

@@ -56,3 +56,6 @@ nvidia.com
 jfrog.io
 kickasstorrents.to
 kickasstorrents.cr
+oraclecloud.com
+oracle.com
+oraclevcn.com

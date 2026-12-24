@@ -59,3 +59,4 @@ kickasstorrents.cr
 oraclecloud.com
 oracle.com
 oraclevcn.com
+oracleimg.com

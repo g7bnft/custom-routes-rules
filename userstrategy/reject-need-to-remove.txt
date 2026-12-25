@@ -85,4 +85,4 @@ contentful.com
 monad.xyz
 branch.io
 a.hcaptcha.com
-oraclecloud.com
+console-telemetry.oci.oraclecloud.com

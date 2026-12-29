@@ -154,3 +154,5 @@ blindmeet.app
 onesignal.com
 os-content.com
 solseed.cn
+ai.ytimg.com
+login.corp.google.com

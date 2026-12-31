@@ -65,3 +65,4 @@ trustarc.com
 lightning.ai
 nic.eu.org
 cloudflare.com
+digitalplat.org
